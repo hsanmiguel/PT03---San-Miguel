@@ -1,0 +1,106 @@
+#result {
+    width: 100%;
+    min-height: 300px;
+    max-height: 500px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 1em;
+    margin-top: 1em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 32px 24px;
+    max-width: 350px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form input {
+    display: block;
+    margin-bottom: 16px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form button {
+    padding: 10px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+    background: #333;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#result {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 24px;
+    max-width: 350px;
+    margin: 0 auto 24px auto;
+    font-size: 16px;
+    color: #333;
+    white-space: pre-wrap;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    color: #393636;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 70px;
+}
+
+h3 {
+    font-family: Arial, sans-serif;
+    color: #3f3d3d;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    background-image: url('./assets/giyu.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 18px;
+}
